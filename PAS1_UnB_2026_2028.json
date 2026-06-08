@@ -1,0 +1,575 @@
+{
+  "name": "PAS 1 UnB 2026-2028",
+  "cargo": "Programa de Avaliação Seriada - 1ª Etapa",
+  "edital": "Subprograma 2026-2028",
+  "banca": "CEBRASPE",
+  "subjects": [
+    {
+      "id": "898af4d3-4df2-4cc7-9673-074517dd8375",
+      "subject": "Língua Portuguesa",
+      "color": "#ef4444",
+      "topics": [
+        {
+          "topic_text": "Interpretação de Textos",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Gêneros Textuais",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Variação Linguística",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Coesão e Coerência",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Funções da Linguagem",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Gramática Contextual",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "46f64e1f-7548-4095-a40c-f7d4633e12e8",
+      "subject": "Literatura",
+      "color": "#3b82f6",
+      "topics": [
+        {
+          "topic_text": "Leitura Literária",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Escolas Literárias",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Poesia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Narrativa",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Teatro",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Literatura Brasileira",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "3831bcca-efce-43bd-8ab7-d3fa068a9a85",
+      "subject": "Matemática",
+      "color": "#22c55e",
+      "topics": [
+        {
+          "topic_text": "Conjuntos",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Razões e Proporções",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Funções",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Geometria Plana",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Trigonometria",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Estatística e Probabilidade",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "328006ff-4ebf-40b9-8e6a-761f97b7905b",
+      "subject": "Física",
+      "color": "#eab308",
+      "topics": [
+        {
+          "topic_text": "Cinemática",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Dinâmica",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Energia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Termologia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Óptica",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Ondulatória",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "e85a8ed1-5eed-431c-8aff-cc67d741c03e",
+      "subject": "Química",
+      "color": "#8b5cf6",
+      "topics": [
+        {
+          "topic_text": "Estrutura Atômica",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Ligações Químicas",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Funções Inorgânicas",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Estequiometria",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Soluções",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Química Ambiental",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "2ba0e3d1-4b1c-4415-a88f-015e8111735f",
+      "subject": "Biologia",
+      "color": "#ec4899",
+      "topics": [
+        {
+          "topic_text": "Citologia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Genética",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Ecologia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Evolução",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Fisiologia Humana",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Biodiversidade",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "d50999cd-1fd1-4001-8d04-4c40e4bd365f",
+      "subject": "História",
+      "color": "#ef4444",
+      "topics": [
+        {
+          "topic_text": "Brasil Colonial",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Brasil Império",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "República",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "História Antiga",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "História Moderna",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "História Contemporânea",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "6ae4c4e5-3383-4838-823a-16220d4afc17",
+      "subject": "Geografia",
+      "color": "#3b82f6",
+      "topics": [
+        {
+          "topic_text": "Cartografia",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Geografia Física",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Geopolítica",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "População",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Urbanização",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Meio Ambiente",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "895b52b8-4cec-4382-9e8b-781b9fcc5eec",
+      "subject": "Filosofia",
+      "color": "#22c55e",
+      "topics": [
+        {
+          "topic_text": "Pré-Socráticos",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Sócrates",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Platão",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Aristóteles",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Ética",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Conhecimento",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "d819ec2a-999d-4de6-99d4-d2c152f86e25",
+      "subject": "Sociologia",
+      "color": "#eab308",
+      "topics": [
+        {
+          "topic_text": "Cultura",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Cidadania",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Movimentos Sociais",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Trabalho",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Desigualdade Social",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Estado",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "f77c0643-c75d-411a-ac2c-fb7449926e94",
+      "subject": "Artes",
+      "color": "#8b5cf6",
+      "topics": [
+        {
+          "topic_text": "Artes Visuais",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Música",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Teatro",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Cinema",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Patrimônio Cultural",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Arte Brasileira",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "c8fe3ed1-8d47-4c28-af39-e8672418b001",
+      "subject": "Língua Estrangeira",
+      "color": "#ec4899",
+      "topics": [
+        {
+          "topic_text": "Reading Comprehension",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Vocabulary",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Grammar",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Text Interpretation",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Communication",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Culture",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 6
+    },
+    {
+      "id": "5991ccb0-b2a3-4341-b801-48d3e1611029",
+      "subject": "Obras Obrigatórias",
+      "color": "#ef4444",
+      "topics": [
+        {
+          "topic_text": "Literatura",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Música",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Artes Visuais",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Cinema",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        },
+        {
+          "topic_text": "Teatro",
+          "sub_topics": [],
+          "question_count": 0,
+          "is_grouping_topic": false
+        }
+      ],
+      "total_topics_count": 5
+    }
+  ],
+  "bancaTopicWeights": {}
+}
